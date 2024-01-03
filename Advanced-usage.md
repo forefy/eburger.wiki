@@ -1,3 +1,4 @@
+# Advanced compilation
 Eburger will try to install the correct solidity version and compile the code for you, so read this only if you are having troubles with compiling automatically.
 
 - First, locate the folder at the root of all the packages, for example in hardhat `node_modules`.
@@ -9,4 +10,4 @@ Eburger will try to install the correct solidity version and compile the code fo
 - Double check that you can now see the contract JSON AST under `eburger/contract_asts`
 - Run `python main.py -ast contract_outputs/SomeContract.json`
 
-## If you found a contract you couldn't run eBurger on, open an issue ‼️  we'll happily try it for you!
+If you found a contract you couldn't run eBurger on, open an issue ‼️  we'll happily try it for you!
