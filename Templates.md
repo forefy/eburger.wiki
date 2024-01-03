@@ -1,3 +1,15 @@
+# Adding a template
+If you feel like contributing a template to the community, either for making blockchain safer, improving your online presence and resume, or for learning and fun, we'd love to see and review your templates.
+
+Another possible use case here, is that you can use the project to create one-time project-specific templates in around 2 minutes - Here's how:
+1. Open Chat-GPT 4 (Will work much better than 3.5)
+2. Get a JSON AST of your contract - `python main.py -folder ../ProjectToScan/src/` (output at `contract_outputs/<your-project>.json`
+3. Upload or paste (if not that large) the JSON AST of the contract
+4. Paste an existing YAML template from this repo, see under [templates/](https://github.com/forefy/eburger/tree/main/templates)
+5. ```Please understand the YAML structure and apply the same logic to create a new template that will find <WHATEVER YOU CURRENTLY DESIRE, AS TECHNICAL AS POSSIBLE> at the solidity AST JSON format as provided in the file above. Test code locally and ensure it works and return the new YAML template.```
+
+Add the new template to the templates folder and eburger again to inspect the results.
+
 # YAML Format
 To understand best, let's review the structure of a YAML template:
 
@@ -19,15 +31,17 @@ python: |
     Raw python code
 ```
 
+# Util functions
+You can call util functions to perform quick operations within the template.
+For example:
+```
+# Extract the filenames from the 'sources' key, which usually contains file paths
+def extract_file_list_from_ast(ast_data):
+..
 
-# Adding a template
-If you feel like contributing a template to the community, either for making blockchain safer, improving your online presence and resume, or for learning and fun, we'd love to see and review your templates.
+# Extract highlighted code given a solidity src_location and a contract path
+def parse_code_highlight(src_location, file_path):
+..
+```
 
-Another possible use case here, is that you can use the project to create one-time project-specific templates in around 2 minutes - Here's how:
-1. Open Chat-GPT 4 (Will work much better than 3.5)
-2. Get a JSON AST of your contract - `python main.py -folder ../ProjectToScan/src/` (output at `contract_outputs/<your-project>.json`
-3. Upload or paste (if not that large) the JSON AST of the contract
-4. Paste an existing YAML template from this repo, see under [templates/](https://github.com/forefy/eburger/tree/main/templates)
-5. ```Please understand the YAML structure and apply the same logic to create a new template that will find <WHATEVER YOU CURRENTLY DESIRE, AS TECHNICAL AS POSSIBLE> at the solidity AST JSON format as provided in the file above. Test code locally and ensure it works and return the new YAML template.```
-
-Add the new template to the templates folder and eburger again to inspect the results.
+To see available functions or add/request new ones refer to [template_utils.py](https://github.com/forefy/eburger/blob/main/eburger/template_utils.py)
