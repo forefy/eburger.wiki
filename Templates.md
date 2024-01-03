@@ -3,7 +3,7 @@ If you feel like contributing a template to the community, either for making blo
 
 Another possible use case here, is that you can use the project to create one-time project-specific templates in around 2 minutes - Here's how:
 1. Open Chat-GPT 4 (Will work much better than 3.5)
-2. Get a JSON AST of your contract - `python main.py -folder ../ProjectToScan/src/` (output at `contract_outputs/<your-project>.json`
+2. Get a JSON AST of your contract - `eburger -f ../ProjectToScan/src/` (output at `contract_outputs/<your-project>.json`
 3. Upload or paste (if not that large) the JSON AST of the contract
 4. Paste an existing YAML template from this repo, see under [templates/](https://github.com/forefy/eburger/tree/main/templates)
 5. ```Please understand the YAML structure and apply the same logic to create a new template that will find <WHATEVER YOU CURRENTLY DESIRE, AS TECHNICAL AS POSSIBLE> at the solidity AST JSON format as provided in the file above. Test code locally and ensure it works and return the new YAML template.```
