@@ -1,0 +1,33 @@
+# YAML Format
+To understand best, let's review the structure of a YAML template:
+
+```yaml
+name: "Name of the insight to create"
+description: "Short description"
+severity: "Medium"
+action-items:
+    - "What to do when raised (e.g. continue reviewing xyz, apply immediate fix abc etc."
+references:
+    - "Knowledge related reference"
+reports:
+    - "Link to an existing report showcasing the impact of the issue"
+vulnerable_contracts:
+    - "Link to a vulnerable contract this template triggers an issue for"
+pseudo: |
+    Simplified explanation of the logic of the template
+python: |
+    Raw python code
+```
+
+
+# Adding a template
+If you feel like contributing a template to the community, either for making blockchain safer, improving your online presence and resume, or for learning and fun, we'd love to see and review your templates.
+
+Another possible use case here, is that you can use the project to create one-time project-specific templates in around 2 minutes - Here's how:
+1. Open Chat-GPT 4 (Will work much better than 3.5)
+2. Get a JSON AST of your contract - `python main.py -folder ../ProjectToScan/src/` (output at `contract_outputs/<your-project>.json`
+3. Upload or paste (if not that large) the JSON AST of the contract
+4. Paste an existing YAML template from this repo, see under [templates/](https://github.com/forefy/eburger/tree/main/templates)
+5. ```Please understand the YAML structure and apply the same logic to create a new template that will find <WHATEVER YOU CURRENTLY DESIRE, AS TECHNICAL AS POSSIBLE> at the solidity AST JSON format as provided in the file above. Test code locally and ensure it works and return the new YAML template.```
+
+Add the new template to the templates folder and eburger again to inspect the results.
