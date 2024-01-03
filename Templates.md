@@ -31,7 +31,7 @@ python: |
     Raw python code
 ```
 
-# Util functions
+## Python utility functions
 You can call util functions to perform quick operations within the template.
 For example:
 ```python
@@ -43,5 +43,9 @@ def extract_file_list_from_ast(ast_data):
 def parse_code_highlight(src_location, file_path):
 ..
 ```
+
+## Python control of template output
+To decide what data is raised on the insight (conclusions of the template) keep formatted list inside a variable called `results`.
+This is how eBurger knows what part of script to use as the final highlight to what's wrong with the scanned contract.
 
 To see available functions or add/request new ones refer to [template_utils.py](https://github.com/forefy/eburger/blob/main/eburger/template_utils.py)
