@@ -34,7 +34,7 @@ python: |
 # Util functions
 You can call util functions to perform quick operations within the template.
 For example:
-```
+```python
 # Extract the filenames from the 'sources' key, which usually contains file paths
 def extract_file_list_from_ast(ast_data):
 ..
