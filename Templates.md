@@ -31,15 +31,17 @@ python: |
     Raw python code
 ```
 
+## Python utility variables
+Some data is set up for you to use within the template from the start.
+
+`ast_data` - The JSON dict the template parses for finding.
+
+`src_file_list` - A list of the original source files of the target AST.
+
 ## Python utility functions
 You can call util functions to perform quick operations within the template.
 For example:
 ```python
-# Extract the filenames from the 'sources' key, which usually contains file paths
-def extract_file_list_from_ast(ast_data):
-..
-
-
 # Extract highlighted code given a solidity src_location and a contract path
 def parse_code_highlight(src_location, file_path):
 ..
