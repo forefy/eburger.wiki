@@ -38,6 +38,8 @@ Some data is set up for you to use within the template from the start.
 
 `src_file_list` - A list of the original source files of the target AST.
 
+`project_root` - Path to the target project.
+
 ## Python utility functions
 You can call util functions to perform quick operations within the template.
 For example:
