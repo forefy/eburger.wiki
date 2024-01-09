@@ -11,11 +11,14 @@ If you found a contract you couldn't run eBurger on, open an issue ‼️  we'll
 
 # eBurger outputs
 ```bash
+eburger
+tree
 
-```
-```bash
 .
-├── .eburger #
-│   └── solidity-files-cache.json
-├── eburger-output.json
+├── .eburger                                   # Extended outputs directory
+│   └── <analysis_name>.json                   # Project's AST in JSON format
+│   └── eburger_output_<analysis_name>.json.   # Insights from templates
+│   └── <analysis_name>.html                   # Visual Call Flow Graph of the contract
+│   └── <analysis_name>.py                     # Project's AST in Python format
+├── eburger-output.json                        # Insights from templates, only generated if insights were found
 ```
