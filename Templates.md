@@ -44,10 +44,16 @@ Some data is set up for you to use within the template from the start.
 You can call util functions to perform quick operations within the template.
 For example:
 ```python
-# Extract highlighted code given a solidity src_location and a contract path
-def parse_code_highlight(src_location, file_path):
-..
+# Extract highlighted icode lines
+def parse_code_highlight(node: dict, src_file_list: list) -> (str, str, str):
+  ..
 ```
+In the template, you can use it like so:
+```python
+file_path, lines, vuln_code = parse_code_highlight(node, src_file_list)
+results.append({"file": file_path, "lines": lines, "code": vuln_code})
+```
+
 To see available functions or add/request new ones refer to [template_utils.py](https://github.com/forefy/eburger/blob/main/eburger/template_utils.py)
 
 ## Python control of template output
