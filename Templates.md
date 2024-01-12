@@ -25,8 +25,6 @@ reports:
     - "Link to an existing report showcasing the impact of the issue"
 vulnerable_contracts:
     - "Link to a vulnerable contract this template triggers an issue for"
-pseudo: |
-    Simplified explanation of the logic of the template
 python: |
     Raw python code
 ```
