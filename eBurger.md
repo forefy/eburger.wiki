@@ -1,4 +1,4 @@
-Welcome to the eburger wiki!
+Welcome to the eBurger wiki!
 
 # Docs
 
