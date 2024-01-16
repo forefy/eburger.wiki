@@ -62,4 +62,4 @@ To see available functions or add/request new ones refer to [template_utils.py](
 ## Python control of template output
 To decide what data is raised on the insight (conclusions of the template) keep formatted list inside a variable called `results`.
 
-This is how eBurger knows what part of script to use as the final highlight to what's wrong with the scanned contract.
+This is how eburger knows what part of script to use as the final highlight to what's wrong with the scanned contract.
