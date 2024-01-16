@@ -7,7 +7,7 @@ To set a custom templates folder, run `eburger -t my_templates_folder/`. eburger
 If you feel like contributing a template to the community, either for making the blockchain safer, improving your online presence and resume, or for learning and fun, we'd love to see and review your templates.
 
 Another possible use case here, is that you can use the project to create one-time project-specific templates in around 2 minutes - Here's how:
-1. Open Chat-GPT 4 (Will work much better than 3.5)
+1. Open ChatGPT 4 (Will work much better than 3.5)
 2. Get a JSON AST of your contract - `eburger -f ../ProjectToScan/src/` (output at `.eburger/<your-project-and-timestamp>.json`
 3. Upload or paste (if not that large) the JSON AST of the contract
 4. Paste an existing YAML template from this repo, see under [templates/](https://github.com/forefy/eburger/tree/main/templates)
