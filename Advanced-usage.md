@@ -34,3 +34,40 @@ eburger -f ../ProjectToScan/src/ -r @openzeppelin/=../ProjectToScan/lib/openzepp
 
 
 If you found a contract you couldn't run eburger on, open an issue ‼️  we'll happily try it for you!
+
+
+# Convenience
+
+## Loading specific templates
+Default templates are loaded from the installed python package, but you can load your own templates from anywhere
+
+```
+eburger -t my_templates/ -f MyContract/
+```
+
+Or patterns
+```
+eburger -t missing*.yaml -f MyContract/
+```
+
+Or specific files
+```
+eburger -t template_1.yaml template_2.yaml -f MyContract/
+```
+
+## Filtering noise
+There are varying log levels available:
+
+`success`
+`error` 
+`warning` 
+`info` 
+`debug` 
+`insights` 
+
+You can hide certain log levels like so:
+```
+eburger . --no info warning
+```
+
+The only exception is the "debug", that will only be shown if specified as an argument.
