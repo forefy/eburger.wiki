@@ -1,5 +1,5 @@
 # eBurger outputs
-```bash
+```
 eburger
 tree
 
@@ -36,7 +36,7 @@ eburger -f ../ProjectToScan/src/ -r @openzeppelin/=../ProjectToScan/lib/openzepp
 If you found a contract you couldn't run eburger on, open an issue ‼️  we'll happily try it for you!
 
 
-# Convenience
+# Generics
 
 ## Loading specific templates
 Default templates are loaded from the installed python package, but you can load your own templates from anywhere
@@ -71,3 +71,24 @@ eburger . --no info warning
 ```
 
 The only exception is the "debug", that will only be shown if specified as an argument.
+
+## Only count NSLOC
+The NSLOC module can print code lines of the contract, excluding empty lines, comments, test/script folders, certain 3rd parties and more.
+
+NSLOC can be found in the `eburger-output.json` file.
+
+If you want to only print the nsloc and skip the analysis:
+
+```
+eburger -f ../MyContract --nsloc
+
++------------------------------------------------------+------+------+-------+---------+
+|                     Source files                     | Code | Docs | Empty | Strings |
++------------------------------------------------------+------+------+-------+---------+
+|   /Users/test/Desktop/MyContract/src/MyToken.sol     |  8   |  1   |   7   |    0    |
+| /Users/test/Desktop/MyContract/src/VaultFactory.sol  |  9   |  1   |   6   |    0    |
+|    /Users/test/Desktop/MyContract/src/Vault.sol      |  56  |  26  |   32  |    0    |
+|                                                      |      |      |       |         |
+|                    Total 3 files                     |  73  |  28  |   45  |    0    |
++------------------------------------------------------+------+------+-------+---------+
+```
