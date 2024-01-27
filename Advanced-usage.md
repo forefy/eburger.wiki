@@ -67,7 +67,7 @@ There are varying log levels available:
 
 You can hide certain log levels like so:
 ```
-eburger . --no info warning
+eburger --no info warning
 ```
 
 The only exception is the "debug", that will only be shown if specified as an argument.
