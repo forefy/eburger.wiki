@@ -6,7 +6,7 @@ tree
 .
 ├── .eburger                                   # Extended outputs directory
 │   └── <analysis_name>.json                   # Project's AST in JSON format
-│   └── eburger_output_<analysis_name>.json.   # Insights from templates
+│   └── eburger_output_<analysis_name>.json.   # Insights from templates, other metadata
 ├── eburger-output.json                        # Insights from templates, only generated if insights were found
 ```
 
