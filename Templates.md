@@ -9,11 +9,11 @@ If you feel like contributing a template to the community, either for making the
 Another possible use case here, is that you can use the project to create one-time project-specific templates in around 2 minutes - Here's how:
 1. Open ChatGPT 4 (Will work much better than 3.5)
 2. Get a JSON AST of your contract - `eburger -f ../ProjectToScan/src/` (output at `.eburger/<your-project-and-timestamp>.json`
-3. Upload or paste (if not that large) the JSON AST of the contract
-4. Paste an existing YAML template from this repo, see under [templates/](https://github.com/forefy/eburger/tree/main/templates)
-5. ```Please understand the YAML structure and apply the same logic to create a new template that will find <WHATEVER YOU CURRENTLY DESIRE, AS TECHNICAL AS POSSIBLE> at the solidity AST JSON format as provided in the file above. Test code locally and ensure it works and return the new YAML template.```
+3. Upload or paste (if not that large) the JSON AST of the contract to the ChatGPT chat
+4. In the same chat session also paste an existing YAML template from this repo, see under [templates/](https://github.com/forefy/eburger/tree/main/templates)
+5. In the same chat session, put this prompt ```Please understand the YAML structure and apply the same logic to create a new template that will find <WHATEVER YOU CURRENTLY DESIRE, AS TECHNICAL AS POSSIBLE> at the solidity AST JSON format as provided in the file above. Test code locally and ensure it works and return the new YAML template.```
 
-Add the new template to the templates folder and eburger again to inspect the results.
+Add the new template to the templates folder and eburger again to inspect the results. Normally some tweaks will be required (which is ideal, without the human factor there's no uniqueness to the template), save the new YAML template under your prefered yaml templates folder (see explanation above) and run eburger with the new template to see the results.
 
 # YAML Format
 To understand best, let's review the structure of a YAML template:
