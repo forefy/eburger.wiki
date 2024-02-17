@@ -12,7 +12,7 @@ tree
 
 
 # Advanced compilation targets
-eburger will try to install the correct solidity version and compile the code for you. If certain framework files are present in the path (like `foundry.toml`), eburger will try to install and use the native CLI tooling for the project.
+eBurger will try to install the correct solidity version and compile the code for you. If certain framework files are present in the path (like `foundry.toml`), eburger will try to install and use the native CLI tooling for the project.
 
 
 
