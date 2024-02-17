@@ -22,6 +22,7 @@ To understand best, let's review the structure of a YAML template:
 name: "Name of the insight to create"
 description: "Short description"
 severity: "Medium"
+precision: "Medium"
 action-items:
     - "What to do when raised (e.g. continue reviewing xyz, apply immediate fix abc etc."
 references:
