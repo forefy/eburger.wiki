@@ -30,7 +30,7 @@ precision: "Medium"
 description: "Short description"
 impact: "The risk this issue introduces"
 action-items:
-    - "What to do when raised (e.g. continue reviewing xyz, apply immediate fix abc etc."
+    - "What to do when raised (e.g. continue reviewing xyz, apply immediate fix abc etc.)"
 references:
     - "Knowledge related reference"
 reports:
