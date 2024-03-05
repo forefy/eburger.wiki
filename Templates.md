@@ -24,6 +24,7 @@ Add the new template to the templates folder and eburger again to inspect the re
 To understand best, let's review the structure of a YAML template:
 
 ```yaml
+version: 1.0.4
 name: "Name of the insight to create"
 severity: "Medium"
 precision: "Medium"
