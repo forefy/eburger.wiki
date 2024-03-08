@@ -24,7 +24,7 @@ Add the new template to the templates folder and eburger again to inspect the re
 To understand best, let's review the structure of a YAML template:
 
 ```yaml
-version: 1.0.4
+version: 1.0.5 # minimal eburger version required
 name: "Name of the insight to create"
 severity: "Medium"
 precision: "Medium"
@@ -45,29 +45,40 @@ python: |
 ## Python utility variables
 Some data is set up for you to use within the template from the start.
 
-`ast_data` - The JSON dict the template parses for finding.
+`ast_data` - The JSON AST dictionary representing the contract, iterateable and queryable from within the template.
 
-`src_file_list` - A list of the original source files of the target AST.
+`results` - A local array to store eburger-formatted result dicts, these will be later parsed as insights. Results are usually AST nodes where the insights should be marked (e.g. in code editors and so).
 
-`project_root` - Path to the target project.
+`project_root` - Path to the target project's root directory.
+
 
 ## Python utility functions
 You can call util functions to perform quick operations within the template.
 For example:
 ```python
-# Extract highlighted icode lines
-def parse_code_highlight(node: dict, src_file_list: list) -> (str, str, str):
-  ..
+def get_nodes_by_types(
+    node: dict,
+    node_types: Union[str, list],
+    filter_key: str = None,
+    filter_value: str = None,
+) -> list:
+    """
+    Finds nodes of specific types within the given node or AST.
+
+    :param node: The node or AST to search.
+    :param node_types: The type(s) of nodes to find.
+    :param filter_key: A JSON key to find and filter by.
+    :param filter_value: filter_key value to search.
+    :return: A list of nodes of the specified types.
+    """
+    ..
 ```
 In the template, you can use it like so:
 ```python
-file_path, lines, vuln_code = parse_code_highlight(node, src_file_list)
-results.append({"file": file_path, "lines": lines, "code": vuln_code})
+results = []
+function_definitions = get_nodes_by_types(ast_data, "FunctionDefinition")
+for function_definition in function_definitions:
+    ...
 ```
 
 To see available functions or add/request new ones refer to [template_utils.py](https://github.com/forefy/eburger/blob/main/eburger/template_utils.py)
-
-## Python control of template output
-To decide what data is raised on the insight (conclusions of the template) keep formatted list inside a variable called `results`.
-
-This is how eburger knows what part of script to use as the final highlight to what's wrong with the scanned contract.
